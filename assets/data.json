@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T08:07:54.924Z",
+  "fetchedAt": "2026-12-05T20:44:04.923Z",
   "user": {
     "repositories": {
       "nodes": [
@@ -32,12 +32,18 @@
           "description": null,
           "homepageUrl": "https://jeewa-rebuild.vercel.app",
           "url": "https://github.com/its-anjana03/Jeewa-Rebuild"
+        },
+        {
+          "name": "ceylon-elixir-site",
+          "description": "Ceylon Elixir: one-page site for True Ceylon cinnamon (Astro, Tailwind v4, GSAP)",
+          "homepageUrl": "https://its-anjana03.github.io/ceylon-elixir-site/",
+          "url": "https://github.com/its-anjana03/ceylon-elixir-site"
         }
       ]
     },
     "contributionsCollection": {
       "contributionCalendar": {
-        "totalContributions": 158,
+        "totalContributions": 163,
         "weeks": [
           {
             "contributionDays": [
@@ -1731,7 +1737,7 @@
               },
               {
                 "date": "2026-12-05",
-                "contributionCount": 0
+                "contributionCount": 5
               }
             ]
           }
