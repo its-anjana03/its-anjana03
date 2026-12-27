@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T22:10:05.367Z",
+  "fetchedAt": "2026-12-27T06:08:40.069Z",
   "user": {
     "repositories": {
       "nodes": [
@@ -45,38 +45,6 @@
       "contributionCalendar": {
         "totalContributions": 163,
         "weeks": [
-          {
-            "contributionDays": [
-              {
-                "date": "2025-12-21",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-22",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-23",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-24",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-25",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-26",
-                "contributionCount": 0
-              },
-              {
-                "date": "2025-12-27",
-                "contributionCount": 0
-              }
-            ]
-          },
           {
             "contributionDays": [
               {
@@ -1737,6 +1705,14 @@
               },
               {
                 "date": "2026-12-26",
+                "contributionCount": 0
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2026-12-27",
                 "contributionCount": 0
               }
             ]
